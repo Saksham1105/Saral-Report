@@ -183,3 +183,10 @@
 - Confirmed the displayed Hindi/Hinglish processing message is a generic fallback and the app previously swallowed the underlying exception.
 - Added server-side traceback logging for pipeline failures. The uploaded report bytes and OCR text are not logged by this handler; the UI continues to show the generic message.
 - Python 3.10 `py_compile` passed. The actual OCR/pipeline failure remains unknown until the hosted app is retried and its logs are reviewed.
+
+### 2026-12-05 - Streamlit Cloud OpenCV runtime libraries
+- Reproduced the report-processing failure using the built-in synthetic sample and inspected the Streamlit Cloud traceback. The first failure was `ImportError: libGL.so.1: cannot open shared object file` while PaddleX imported OpenCV; a subsequent Streamlit rerun then emitted PaddleX's duplicate-initialization error.
+- Added root `packages.txt` listing the Linux runtime libraries already installed by the project's Dockerfile (`libgl1`, `libglib2.0-0`, `libgomp1`, `libsm6`, `libxext6`, `libxrender1`) so Streamlit Community Cloud installs the same OS-level dependencies.
+- Verified Streamlit Community Cloud's current dependency documentation specifies root `packages.txt` with one apt package name per line and automatically detects/installs it after a GitHub update. Hosted redeployment and a fresh synthetic-sample processing attempt are pending.
+- Verified the existing Docker demo container can import OpenCV `4.10.0` and PaddleOCR, then processed `/app/sample data to test/syn_0001.png` through the offline pipeline. It returned 3 Hindi cards, `faithfulness.status=pass`, `unsafe.is_unsafe=false`, and `card_schema.status=pass`; expected scale-mismatch warnings appeared for WBC and platelet values.
+- Commit/push of the Cloud dependency manifest is the next step; hosted deployment still needs to rebuild and be re-tested with the same synthetic sample.
