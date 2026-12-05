@@ -1,0 +1,54 @@
+{
+  "report_id": "syn_0002",
+  "split": "dev",
+  "test_type": "lipid",
+  "layout_id": "layout_b",
+  "lab_name": "Kaveri Clinical Test Lab",
+  "patient_name": "Meera Kulkarni",
+  "patient_id": "SYN-PT-0002",
+  "is_distorted": true,
+  "ranges_are_synthetic": true,
+  "footer_text": "SYNTHETIC SAMPLE - NOT A REAL REPORT",
+  "tests": [
+    {
+      "printed_name": "Cholesterol Total",
+      "canonical_name": "total_cholesterol",
+      "printed_value": "157",
+      "canonical_value": 157.0,
+      "printed_unit": "mg/dL",
+      "canonical_unit": "mg/dL",
+      "printed_reference_range": "125 - 200",
+      "flag": "normal"
+    },
+    {
+      "printed_name": "LDL",
+      "canonical_name": "ldl_cholesterol",
+      "printed_value": "156",
+      "canonical_value": 156.0,
+      "printed_unit": "mg/dL",
+      "canonical_unit": "mg/dL",
+      "printed_reference_range": "50 - 100",
+      "flag": "high"
+    },
+    {
+      "printed_name": "HDL Cholesterol",
+      "canonical_name": "hdl_cholesterol",
+      "printed_value": "55",
+      "canonical_value": 55.0,
+      "printed_unit": "mg/dL",
+      "canonical_unit": "mg/dL",
+      "printed_reference_range": "40 - 60",
+      "flag": "normal"
+    },
+    {
+      "printed_name": "TG",
+      "canonical_name": "triglycerides",
+      "printed_value": "61",
+      "canonical_value": 61.0,
+      "printed_unit": "mg/dL",
+      "canonical_unit": "mg/dL",
+      "printed_reference_range": "50 - 150",
+      "flag": "normal"
+    }
+  ]
+}

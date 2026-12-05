@@ -1,0 +1,54 @@
+{
+  "report_id": "syn_0007",
+  "split": "dev",
+  "test_type": "cbc",
+  "layout_id": "layout_c",
+  "lab_name": "Kaveri Clinical Test Lab",
+  "patient_name": "Siddharth Rao",
+  "patient_id": "SYN-PT-0007",
+  "is_distorted": true,
+  "ranges_are_synthetic": true,
+  "footer_text": "SYNTHETIC SAMPLE - NOT A REAL REPORT",
+  "tests": [
+    {
+      "printed_name": "Hb",
+      "canonical_name": "hemoglobin",
+      "printed_value": "15.7",
+      "canonical_value": 15.7,
+      "printed_unit": "g/dL",
+      "canonical_unit": "g/dL",
+      "printed_reference_range": "13.0 - 17.0",
+      "flag": "normal"
+    },
+    {
+      "printed_name": "WBC",
+      "canonical_name": "wbc_count",
+      "printed_value": "4950",
+      "canonical_value": 4.95,
+      "printed_unit": "cells/cumm",
+      "canonical_unit": "10^3/uL",
+      "printed_reference_range": "4000 - 11000",
+      "flag": "normal"
+    },
+    {
+      "printed_name": "Red Blood Cell Count",
+      "canonical_name": "rbc_count",
+      "printed_value": "5.19",
+      "canonical_value": 5.19,
+      "printed_unit": "10^6/uL",
+      "canonical_unit": "10^6/uL",
+      "printed_reference_range": "4.50 - 5.90",
+      "flag": "normal"
+    },
+    {
+      "printed_name": "PLT",
+      "canonical_name": "platelet_count",
+      "printed_value": "1108000",
+      "canonical_value": 1108.0,
+      "printed_unit": "cells/cumm",
+      "canonical_unit": "10^3/uL",
+      "printed_reference_range": "150000 - 450000",
+      "flag": "critical"
+    }
+  ]
+}

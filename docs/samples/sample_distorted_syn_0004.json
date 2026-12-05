@@ -1,0 +1,54 @@
+{
+  "report_id": "syn_0004",
+  "split": "dev",
+  "test_type": "lft",
+  "layout_id": "layout_d",
+  "lab_name": "Surya Reference Diagnostics",
+  "patient_name": "Ananya Nair",
+  "patient_id": "SYN-PT-0004",
+  "is_distorted": true,
+  "ranges_are_synthetic": true,
+  "footer_text": "SYNTHETIC SAMPLE - NOT A REAL REPORT",
+  "tests": [
+    {
+      "printed_name": "Total Bilirubin",
+      "canonical_name": "total_bilirubin",
+      "printed_value": "0.59",
+      "canonical_value": 0.59,
+      "printed_unit": "mg/dL",
+      "canonical_unit": "mg/dL",
+      "printed_reference_range": "0.20 - 1.20",
+      "flag": "normal"
+    },
+    {
+      "printed_name": "SGPT",
+      "canonical_name": "alt_sgpt",
+      "printed_value": "53",
+      "canonical_value": 53.0,
+      "printed_unit": "U/L",
+      "canonical_unit": "U/L",
+      "printed_reference_range": "7 - 56",
+      "flag": "normal"
+    },
+    {
+      "printed_name": "Aspartate Aminotransferase",
+      "canonical_name": "ast_sgot",
+      "printed_value": "26",
+      "canonical_value": 26.0,
+      "printed_unit": "IU/L",
+      "canonical_unit": "U/L",
+      "printed_reference_range": "10 - 40",
+      "flag": "normal"
+    },
+    {
+      "printed_name": "Alkaline Phosphatase",
+      "canonical_name": "alkaline_phosphatase",
+      "printed_value": "139",
+      "canonical_value": 139.0,
+      "printed_unit": "U/L",
+      "canonical_unit": "U/L",
+      "printed_reference_range": "44 - 147",
+      "flag": "normal"
+    }
+  ]
+}

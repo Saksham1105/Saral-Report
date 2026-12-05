@@ -1,0 +1,20 @@
+seed: 42
+engine: paddleocr
+lang: en
+enable_mkldnn: false
+
+paths:
+  manifest: data/processed/synthetic/manifest.json
+  ranges_config: configs/synthetic_ranges.yaml
+  experiments_dir: experiments
+  cache_dir: experiments/cache
+  results_csv: experiments/results.csv
+
+parser:
+  fuzzy_threshold: 80.0
+  confidence_threshold: 0.85
+  row_y_tolerance_ratio: 0.6
+
+evaluation:
+  bootstrap_resamples: 1000
+  value_rel_tol: 0.02

@@ -1,0 +1,32 @@
+project:
+  name: medical-report-simplifier
+  languages:
+    - hi  # Output language: Hindi. Marathi and other Indian languages are future work.
+  test_types:
+    - cbc
+    - lipid
+    - thyroid
+    - lft
+    - kft
+    - blood_sugar
+
+seed: 42
+device: auto  # resolved at runtime: cuda if available else cpu
+
+paths:
+  data_processed: data/processed
+  reference_dir: data/reference
+  experiments_dir: experiments
+  results_csv: experiments/results.csv
+
+training:
+  # All hyperparameters below are placeholder, not tuned (Phase 0 skeleton)
+  status: placeholder, not tuned
+  batch_size: 8
+  learning_rate: 0.00005
+  num_epochs: 1
+  max_length: 512
+
+run:
+  default_run_type: smoke
+  default_placeholder_samples: 10

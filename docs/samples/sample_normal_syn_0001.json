@@ -1,0 +1,54 @@
+{
+  "report_id": "syn_0001",
+  "split": "dev",
+  "test_type": "cbc",
+  "layout_id": "layout_a",
+  "lab_name": "Nirman Synthetic Diagnostics",
+  "patient_name": "Aarav Verma",
+  "patient_id": "SYN-PT-0001",
+  "is_distorted": false,
+  "ranges_are_synthetic": true,
+  "footer_text": "SYNTHETIC SAMPLE - NOT A REAL REPORT",
+  "tests": [
+    {
+      "printed_name": "Hemoglobin",
+      "canonical_name": "hemoglobin",
+      "printed_value": "16.4",
+      "canonical_value": 16.4,
+      "printed_unit": "g/dL",
+      "canonical_unit": "g/dL",
+      "printed_reference_range": "13.0 - 17.0",
+      "flag": "normal"
+    },
+    {
+      "printed_name": "WBC Count",
+      "canonical_name": "wbc_count",
+      "printed_value": "6870",
+      "canonical_value": 6.87,
+      "printed_unit": "cells/cumm",
+      "canonical_unit": "10^3/uL",
+      "printed_reference_range": "4000 - 11000",
+      "flag": "normal"
+    },
+    {
+      "printed_name": "RBC",
+      "canonical_name": "rbc_count",
+      "printed_value": "4.85",
+      "canonical_value": 4.85,
+      "printed_unit": "10^6/uL",
+      "canonical_unit": "10^6/uL",
+      "printed_reference_range": "4.50 - 5.90",
+      "flag": "normal"
+    },
+    {
+      "printed_name": "Platelet Count",
+      "canonical_name": "platelet_count",
+      "printed_value": "434000",
+      "canonical_value": 434.0,
+      "printed_unit": "cells/cumm",
+      "canonical_unit": "10^3/uL",
+      "printed_reference_range": "150000 - 450000",
+      "flag": "normal"
+    }
+  ]
+}

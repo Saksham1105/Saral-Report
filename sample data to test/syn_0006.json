@@ -1,0 +1,44 @@
+{
+  "report_id": "syn_0006",
+  "split": "dev",
+  "test_type": "blood_sugar",
+  "layout_id": "layout_b",
+  "lab_name": "Nirman Synthetic Diagnostics",
+  "patient_name": "Priya Patwardhan",
+  "patient_id": "SYN-PT-0006",
+  "is_distorted": true,
+  "ranges_are_synthetic": true,
+  "footer_text": "SYNTHETIC SAMPLE - NOT A REAL REPORT",
+  "tests": [
+    {
+      "printed_name": "FBS",
+      "canonical_name": "fasting_glucose",
+      "printed_value": "72",
+      "canonical_value": 72.0,
+      "printed_unit": "mg/dL",
+      "canonical_unit": "mg/dL",
+      "printed_reference_range": "70 - 99",
+      "flag": "normal"
+    },
+    {
+      "printed_name": "Glucose PP",
+      "canonical_name": "postprandial_glucose",
+      "printed_value": "36",
+      "canonical_value": 36.0,
+      "printed_unit": "mg/dL",
+      "canonical_unit": "mg/dL",
+      "printed_reference_range": "70 - 140",
+      "flag": "critical"
+    },
+    {
+      "printed_name": "HbA1c",
+      "canonical_name": "hba1c",
+      "printed_value": "5.2",
+      "canonical_value": 5.2,
+      "printed_unit": "%",
+      "canonical_unit": "%",
+      "printed_reference_range": "4.0 - 5.6",
+      "flag": "normal"
+    }
+  ]
+}

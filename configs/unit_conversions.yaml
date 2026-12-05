@@ -1,0 +1,57 @@
+# Definitional unit conversions only (no empirical or heuristic factors).
+
+unit_conversions:
+  - from_unit: "cells/cumm"
+    to_unit: "10^3/uL"
+    factor: 0.001
+    basis: definitional
+    justification: "1 cell/mm3 = 1 cell/uL; dividing by 1000 converts to 10^3/uL."
+    applicable_tests: ["wbc_count", "platelet_count"]
+  - from_unit: "cells/mcL"
+    to_unit: "10^3/uL"
+    factor: 0.001
+    basis: definitional
+    justification: "1 mcL = 1 uL; dividing by 1000 converts to 10^3/uL."
+    applicable_tests: ["wbc_count", "platelet_count"]
+  - from_unit: "million cells/mcL"
+    to_unit: "10^6/uL"
+    factor: 1.0
+    basis: definitional
+    justification: "1 mcL = 1 uL; 1 million/mcL = 1 x 10^6/uL."
+    applicable_tests: ["rbc_count"]
+  - from_unit: "million/cumm"
+    to_unit: "10^6/uL"
+    factor: 1.0
+    basis: definitional
+    justification: "1 mm3 = 1 uL; 1 million/cumm = 1 x 10^6/uL."
+    applicable_tests: ["rbc_count"]
+  - from_unit: "gm/dL"
+    to_unit: "g/dL"
+    factor: 1.0
+    basis: definitional
+    justification: "gm/dL and g/dL are identical notations for grams per deciliter."
+    applicable_tests: ["hemoglobin"]
+  - from_unit: "mIU/L"
+    to_unit: "uIU/mL"
+    factor: 1.0
+    basis: definitional
+    justification: "1 mIU/L = 1000 uIU / 1000 mL = 1 uIU/mL."
+    applicable_tests: ["tsh"]
+  - from_unit: "IU/L"
+    to_unit: "U/L"
+    factor: 1.0
+    basis: definitional
+    justification: "IU/L and U/L are equivalent notation here (international units per liter)."
+    applicable_tests: ["alt_sgpt", "ast_sgot", "alkaline_phosphatase"]
+  - from_unit: "mmol/L"
+    to_unit: "mEq/L"
+    factor: 1.0
+    basis: definitional
+    justification: "1 mmol/L = 1 mEq/L for monovalent ions (Na+, K+)."
+    applicable_tests: ["serum_potassium", "serum_sodium"]
+  - from_unit: "pg/dL"
+    to_unit: "pg/mL"
+    factor: 0.01
+    basis: definitional
+    justification: "1 dL = 100 mL; dividing pg/dL by 100 converts to pg/mL."
+    applicable_tests: ["free_t3"]

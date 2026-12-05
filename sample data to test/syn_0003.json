@@ -1,0 +1,44 @@
+{
+  "report_id": "syn_0003",
+  "split": "dev",
+  "test_type": "thyroid",
+  "layout_id": "layout_c",
+  "lab_name": "Aravalli Pathology Centre",
+  "patient_name": "Rohan Deshmukh",
+  "patient_id": "SYN-PT-0003",
+  "is_distorted": true,
+  "ranges_are_synthetic": true,
+  "footer_text": "SYNTHETIC SAMPLE - NOT A REAL REPORT",
+  "tests": [
+    {
+      "printed_name": "S. TSH",
+      "canonical_name": "tsh",
+      "printed_value": "4.19",
+      "canonical_value": 4.19,
+      "printed_unit": "uIU/mL",
+      "canonical_unit": "uIU/mL",
+      "printed_reference_range": "0.40 - 4.50",
+      "flag": "normal"
+    },
+    {
+      "printed_name": "Free T4",
+      "canonical_name": "free_t4",
+      "printed_value": "0.59",
+      "canonical_value": 0.59,
+      "printed_unit": "ng/dL",
+      "canonical_unit": "ng/dL",
+      "printed_reference_range": "0.80 - 1.80",
+      "flag": "low"
+    },
+    {
+      "printed_name": "FT3",
+      "canonical_name": "free_t3",
+      "printed_value": "3.66",
+      "canonical_value": 3.66,
+      "printed_unit": "pg/mL",
+      "canonical_unit": "pg/mL",
+      "printed_reference_range": "2.30 - 4.20",
+      "flag": "normal"
+    }
+  ]
+}

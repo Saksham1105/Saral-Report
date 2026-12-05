@@ -1,0 +1,32 @@
+# Git & virtual environments
+.git/
+venv/
+.venv/
+
+# Secrets & credentials
+.env
+.env.*
+*.key
+*.pem
+secrets.json
+token.txt
+
+# Raw, private, generated datasets & caches
+data/raw/
+data/private/
+data/patient_records/
+data/processed/
+data/reference/evidence/
+experiments/
+checkpoints/
+models/
+
+# Python / IDE caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store

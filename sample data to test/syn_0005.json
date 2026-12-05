@@ -1,0 +1,54 @@
+{
+  "report_id": "syn_0005",
+  "split": "dev",
+  "test_type": "kft",
+  "layout_id": "layout_a",
+  "lab_name": "Vindhya Bio-Lab",
+  "patient_name": "Vikram Joshi",
+  "patient_id": "SYN-PT-0005",
+  "is_distorted": false,
+  "ranges_are_synthetic": true,
+  "footer_text": "SYNTHETIC SAMPLE - NOT A REAL REPORT",
+  "tests": [
+    {
+      "printed_name": "Serum Creatinine",
+      "canonical_name": "serum_creatinine",
+      "printed_value": "0.69",
+      "canonical_value": 0.69,
+      "printed_unit": "mg/dL",
+      "canonical_unit": "mg/dL",
+      "printed_reference_range": "0.60 - 1.30",
+      "flag": "normal"
+    },
+    {
+      "printed_name": "Urea",
+      "canonical_name": "blood_urea",
+      "printed_value": "28.1",
+      "canonical_value": 28.1,
+      "printed_unit": "mg/dL",
+      "canonical_unit": "mg/dL",
+      "printed_reference_range": "15.0 - 45.0",
+      "flag": "normal"
+    },
+    {
+      "printed_name": "K+",
+      "canonical_name": "serum_potassium",
+      "printed_value": "1.57",
+      "canonical_value": 1.57,
+      "printed_unit": "mEq/L",
+      "canonical_unit": "mEq/L",
+      "printed_reference_range": "3.50 - 5.10",
+      "flag": "critical"
+    },
+    {
+      "printed_name": "Serum Sodium",
+      "canonical_name": "serum_sodium",
+      "printed_value": "141",
+      "canonical_value": 141.0,
+      "printed_unit": "mmol/L",
+      "canonical_unit": "mEq/L",
+      "printed_reference_range": "136 - 145",
+      "flag": "normal"
+    }
+  ]
+}

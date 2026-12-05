@@ -1,0 +1,154 @@
+{
+  "seed": 7305,
+  "count": 10,
+  "split_counts": {
+    "dev": 10,
+    "test": 0
+  },
+  "library_versions": {
+    "Pillow": "12.3.0",
+    "OpenCV": "4.10.0",
+    "NumPy": "2.2.6"
+  },
+  "font_sha256": {
+    "sans_regular": "76d04c18ea243f426b7de1f3ad208e927008f961dc5945e5aad352d0dfde8ee8",
+    "sans_bold": "788abee4c806d660e8aee46689dd8540cd4bb98da03dcc9d171ce3efd99a9173",
+    "serif_regular": "058ea80864aef09a23f45cbec2bb5400bc3dfbdea01c3f10538a21fcb497fb74",
+    "serif_bold": "d754ba427cfe0bca54ae052384baa8f842da5bd6550ad4da024ac441e7a7d5ce",
+    "mono_regular": "f2b83c763e8afd21709333370bed4774337fae82267937e2b5aea7e2fbd922c1",
+    "mono_bold": "bd62a0672d0b9b6710b01df434c80ad54fa5f0835207eb7b17b7a761463067bb",
+    "devanagari": "14ec4af41f27482216d1c2229f417ff9b1425e1babb014e57d1d40d03229853e"
+  },
+  "reports": [
+    {
+      "report_id": "syn_0001",
+      "split": "dev",
+      "test_type": "cbc",
+      "layout_id": "layout_a",
+      "is_distorted": true,
+      "has_critical": false,
+      "has_abnormal": true,
+      "image_path": "sample data to test/syn_0001.png",
+      "json_path": "sample data to test/syn_0001.json",
+      "image_sha256": "5971fd7975e1fd303a924b72a300b7e8cf13a84c0c04e2693648fb2278a4624b",
+      "json_sha256": "a31bf34b893c7fc4aa64dc1c255128f2fa4c2a559b91e5f342044f8095ddf2da"
+    },
+    {
+      "report_id": "syn_0002",
+      "split": "dev",
+      "test_type": "lipid",
+      "layout_id": "layout_b",
+      "is_distorted": true,
+      "has_critical": false,
+      "has_abnormal": true,
+      "image_path": "sample data to test/syn_0002.png",
+      "json_path": "sample data to test/syn_0002.json",
+      "image_sha256": "a6a1058dde091b830bb24c97743574a26e6338007f8dba70ab41f3c4d67b89e0",
+      "json_sha256": "8ef88b6fc3d3d699dc40e913a4508413096503f96f666b7f200edc17b325111c"
+    },
+    {
+      "report_id": "syn_0003",
+      "split": "dev",
+      "test_type": "thyroid",
+      "layout_id": "layout_c",
+      "is_distorted": true,
+      "has_critical": false,
+      "has_abnormal": true,
+      "image_path": "sample data to test/syn_0003.png",
+      "json_path": "sample data to test/syn_0003.json",
+      "image_sha256": "20f2cca5f1997fd2f6d51bc97d5288ebbb37c5fb54b0804559b60899ec5d226f",
+      "json_sha256": "d8287dbc662fb792c88655e06c32c7289307844130c42ca8c1ecfd09fafd06d1"
+    },
+    {
+      "report_id": "syn_0004",
+      "split": "dev",
+      "test_type": "lft",
+      "layout_id": "layout_d",
+      "is_distorted": true,
+      "has_critical": true,
+      "has_abnormal": false,
+      "image_path": "sample data to test/syn_0004.png",
+      "json_path": "sample data to test/syn_0004.json",
+      "image_sha256": "ec8d6de8b46095fe970f31ebac1d76c515115ce9b891bee9321616202898f222",
+      "json_sha256": "bd088d531d9b1f80a577e4df0357e8fe200198542edbc159e740dc33489e09aa"
+    },
+    {
+      "report_id": "syn_0005",
+      "split": "dev",
+      "test_type": "kft",
+      "layout_id": "layout_a",
+      "is_distorted": false,
+      "has_critical": true,
+      "has_abnormal": false,
+      "image_path": "sample data to test/syn_0005.png",
+      "json_path": "sample data to test/syn_0005.json",
+      "image_sha256": "7e1a925072becfbbe215be92a66c2cc18c67a37b0388f23d0707a3b9a3b91561",
+      "json_sha256": "7e2d7cb90161943f8748cfe0d61336c0f2f0f6e458bd4f8804afb1e7b31093c3"
+    },
+    {
+      "report_id": "syn_0006",
+      "split": "dev",
+      "test_type": "blood_sugar",
+      "layout_id": "layout_b",
+      "is_distorted": true,
+      "has_critical": true,
+      "has_abnormal": false,
+      "image_path": "sample data to test/syn_0006.png",
+      "json_path": "sample data to test/syn_0006.json",
+      "image_sha256": "67e25fd8adf5134e0ec5eeaa2e0d21d471c6d0dd6dfccc84c0071383fd203a81",
+      "json_sha256": "e40f3e46c0d6977fe67e6f49a0772e11589d4e1aa2e0d37b0ea5c8ac02a05e82"
+    },
+    {
+      "report_id": "syn_0007",
+      "split": "dev",
+      "test_type": "cbc",
+      "layout_id": "layout_c",
+      "is_distorted": true,
+      "has_critical": true,
+      "has_abnormal": false,
+      "image_path": "sample data to test/syn_0007.png",
+      "json_path": "sample data to test/syn_0007.json",
+      "image_sha256": "8201827f00cae92e3e5c16588461a5907c7cd21548ebd7c5ff6616f17a5c0aae",
+      "json_sha256": "f5fe85560474641bc3685ce5ef996ddf37d1d79a691f494017eda22fb5be713c"
+    },
+    {
+      "report_id": "syn_0008",
+      "split": "dev",
+      "test_type": "lipid",
+      "layout_id": "layout_d",
+      "is_distorted": true,
+      "has_critical": true,
+      "has_abnormal": false,
+      "image_path": "sample data to test/syn_0008.png",
+      "json_path": "sample data to test/syn_0008.json",
+      "image_sha256": "3ce38874d2f85d22f1f49d9fe23ac54e3ded186e07143b660daff6f7e4da82d8",
+      "json_sha256": "d10b4f1490c4c2a74a4df0ce7edaa69995bbde3589ff9094cd4a64ed46ed3de1"
+    },
+    {
+      "report_id": "syn_0009",
+      "split": "dev",
+      "test_type": "thyroid",
+      "layout_id": "layout_a",
+      "is_distorted": true,
+      "has_critical": false,
+      "has_abnormal": true,
+      "image_path": "sample data to test/syn_0009.png",
+      "json_path": "sample data to test/syn_0009.json",
+      "image_sha256": "bab208e73f802238f78b3a7b32ff0e9304bbc501554a6822be667f081f9f76e3",
+      "json_sha256": "bb838f29624908b873f3764fbf9b32da6f92e6a09bbd8be62cc70b13afade2e5"
+    },
+    {
+      "report_id": "syn_0010",
+      "split": "dev",
+      "test_type": "lft",
+      "layout_id": "layout_b",
+      "is_distorted": true,
+      "has_critical": true,
+      "has_abnormal": false,
+      "image_path": "sample data to test/syn_0010.png",
+      "json_path": "sample data to test/syn_0010.json",
+      "image_sha256": "e460865b6441a2701c98103e0d2714bd276b1ae902a08029148102183bdff3c1",
+      "json_sha256": "b9af4c3b0bf00eaac83437cce03acc7f37639b7e1d24861d065be4d010489b43"
+    }
+  ]
+}

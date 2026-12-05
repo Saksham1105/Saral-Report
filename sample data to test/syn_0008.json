@@ -1,0 +1,54 @@
+{
+  "report_id": "syn_0008",
+  "split": "dev",
+  "test_type": "lipid",
+  "layout_id": "layout_d",
+  "lab_name": "Aravalli Pathology Centre",
+  "patient_name": "Kavita Gokhale",
+  "patient_id": "SYN-PT-0008",
+  "is_distorted": true,
+  "ranges_are_synthetic": true,
+  "footer_text": "SYNTHETIC SAMPLE - NOT A REAL REPORT",
+  "tests": [
+    {
+      "printed_name": "Total Cholesterol",
+      "canonical_name": "total_cholesterol",
+      "printed_value": "483",
+      "canonical_value": 483.0,
+      "printed_unit": "mg/dL",
+      "canonical_unit": "mg/dL",
+      "printed_reference_range": "125 - 200",
+      "flag": "critical"
+    },
+    {
+      "printed_name": "LDL-C",
+      "canonical_name": "ldl_cholesterol",
+      "printed_value": "59",
+      "canonical_value": 59.0,
+      "printed_unit": "mg/dL",
+      "canonical_unit": "mg/dL",
+      "printed_reference_range": "50 - 100",
+      "flag": "normal"
+    },
+    {
+      "printed_name": "HDL",
+      "canonical_name": "hdl_cholesterol",
+      "printed_value": "51",
+      "canonical_value": 51.0,
+      "printed_unit": "mg/dL",
+      "canonical_unit": "mg/dL",
+      "printed_reference_range": "40 - 60",
+      "flag": "normal"
+    },
+    {
+      "printed_name": "Triglycerides",
+      "canonical_name": "triglycerides",
+      "printed_value": "112",
+      "canonical_value": 112.0,
+      "printed_unit": "mg/dL",
+      "canonical_unit": "mg/dL",
+      "printed_reference_range": "50 - 150",
+      "flag": "normal"
+    }
+  ]
+}

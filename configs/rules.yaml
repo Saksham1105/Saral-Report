@@ -1,0 +1,19 @@
+seed: 42
+confidence_threshold: 0.85
+
+# Critical-value policy: "union" flags critical if ANY configured source triggers.
+critical_rule: union
+critical_sources:
+  - arup_critical_2026
+  - umich_mlabs_2025
+
+paths:
+  clinical_ranges: data/reference/clinical_ranges.yaml
+  synthetic_ranges: configs/synthetic_ranges.yaml
+  unit_conversions: configs/unit_conversions.yaml
+  synthetic_manifest: data/processed/synthetic/manifest.json
+  synthetic_val_manifest: data/processed/synthetic_val/manifest.json
+  ocr_config: configs/ocr.yaml
+  cache_dir: experiments/cache
+  experiments_dir: experiments
+  results_csv: experiments/results.csv

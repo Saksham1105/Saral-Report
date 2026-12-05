@@ -1,0 +1,65 @@
+# Virtual environments
+venv/
+.venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Environment variables, API keys, and tokens
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+secrets.json
+token.txt
+
+# Raw data & patient-identifiable data (keep out of git)
+data/raw/
+data/private/
+data/patient_records/
+*.pdf
+*.png
+*.jpg
+*.jpeg
+
+# Synthetic reports (keep full generated set out of git; allow manifest and 3 samples)
+data/processed/synthetic/*.png
+data/processed/synthetic/*.json
+!data/processed/synthetic/manifest.json
+data/processed/synthetic_val/*.png
+data/processed/synthetic_val/*.json
+!data/processed/synthetic_val/manifest.json
+!docs/samples/*.png
+
+# Small synthetic upload pack for the examiner demo
+!sample data to test/
+!sample data to test/*.png
+!sample data to test/*.json
+!sample data to test/manifest.json
+!sample data to test/README.md
+
+# OCR cache (keep raw cached OCR outputs out of git)
+experiments/cache/
+experiments/llm_cache/
+
+# Reference source raw evidence logs (keep out of git)
+data/reference/evidence/
+
+# Model checkpoints & weights
+checkpoints/
+models/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.bin
+
+# IDE / OS
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store

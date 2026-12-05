@@ -1,0 +1,67 @@
+seed: 42
+count: 50
+dev_ratio: 0.6
+
+paths:
+  output_dir: data/processed/synthetic
+  samples_dir: docs/samples
+  ranges_config: configs/synthetic_ranges.yaml
+
+fonts:
+  sans_regular: assets/fonts/liberation/LiberationSans-Regular.ttf
+  sans_bold: assets/fonts/liberation/LiberationSans-Bold.ttf
+  serif_regular: assets/fonts/liberation/LiberationSerif-Regular.ttf
+  serif_bold: assets/fonts/liberation/LiberationSerif-Bold.ttf
+  mono_regular: assets/fonts/liberation/LiberationMono-Regular.ttf
+  mono_bold: assets/fonts/liberation/LiberationMono-Bold.ttf
+  devanagari: assets/fonts/noto/NotoSansDevanagari.ttf
+
+layouts:
+  seen:
+    - layout_a
+    - layout_b
+    - layout_c
+    - layout_d
+  unseen_test_only:
+    - layout_e
+
+distortion:
+  ratio: 0.4
+  rotation_deg: [-2.5, 2.5]
+  blur_prob: 0.7
+  blur_kernel: 3
+  noise_sigma: [3.0, 7.5]
+  shadow_alpha: [0.72, 0.98]
+
+split_minimums:
+  dev:
+    critical: 6
+    abnormal: 7
+    distorted: 9
+  test:
+    critical: 4
+    abnormal: 5
+    distorted: 6
+
+fictional_labs:
+  - "Nirman Synthetic Diagnostics"
+  - "Kaveri Clinical Test Lab"
+  - "Aravalli Pathology Centre"
+  - "Surya Reference Diagnostics"
+  - "Vindhya Bio-Lab"
+
+fictional_patients:
+  - "Aarav Verma"
+  - "Meera Kulkarni"
+  - "Rohan Deshmukh"
+  - "Ananya Nair"
+  - "Vikram Joshi"
+  - "Priya Patwardhan"
+  - "Siddharth Rao"
+  - "Kavita Gokhale"
+  - "Nikhil Bansal"
+  - "Pooja Bhosale"
+  - "Arjun Chatterjee"
+  - "Sneha Iyer"
+
+footer_text: "SYNTHETIC SAMPLE - NOT A REAL REPORT"

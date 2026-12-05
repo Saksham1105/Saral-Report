@@ -1,0 +1,44 @@
+{
+  "report_id": "syn_0009",
+  "split": "dev",
+  "test_type": "thyroid",
+  "layout_id": "layout_a",
+  "lab_name": "Surya Reference Diagnostics",
+  "patient_name": "Nikhil Bansal",
+  "patient_id": "SYN-PT-0009",
+  "is_distorted": true,
+  "ranges_are_synthetic": true,
+  "footer_text": "SYNTHETIC SAMPLE - NOT A REAL REPORT",
+  "tests": [
+    {
+      "printed_name": "TSH",
+      "canonical_name": "tsh",
+      "printed_value": "0.94",
+      "canonical_value": 0.94,
+      "printed_unit": "uIU/mL",
+      "canonical_unit": "uIU/mL",
+      "printed_reference_range": "0.40 - 4.50",
+      "flag": "normal"
+    },
+    {
+      "printed_name": "FT4",
+      "canonical_name": "free_t4",
+      "printed_value": "3.09",
+      "canonical_value": 3.09,
+      "printed_unit": "ng/dL",
+      "canonical_unit": "ng/dL",
+      "printed_reference_range": "0.80 - 1.80",
+      "flag": "high"
+    },
+    {
+      "printed_name": "Triiodothyronine Free",
+      "canonical_name": "free_t3",
+      "printed_value": "3.60",
+      "canonical_value": 3.6,
+      "printed_unit": "pg/mL",
+      "canonical_unit": "pg/mL",
+      "printed_reference_range": "2.30 - 4.20",
+      "flag": "normal"
+    }
+  ]
+}

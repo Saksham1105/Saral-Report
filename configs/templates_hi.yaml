@@ -1,0 +1,21 @@
+status: draft_unreviewed
+note: "Fixed Hindi templates. Requires review by a native Hindi speaker and a clinician before final evaluation."
+language: hi
+
+disclaimer_hi: "अस्वीकरण: यह केवल एक सरल व्याख्या सहायता है, चिकित्सा निदान नहीं। कृपया किसी भी जांच परिणाम या उपचार के लिए अपने डॉक्टर से सलाह लें। अपनी दवा की खुराक न बदलें और न ही दवा बंद करें।"
+
+critical_urgent_hi: "महत्वपूर्ण सूचना: यह मान गंभीर सीमा में है। कृपया तुरंत अपने डॉक्टर से संपर्क करें।"
+
+possible_critical_urgent_hi: "सावधानी: कम OCR विश्वास के कारण सत्यापन आवश्यक है, लेकिन पढ़ा गया मान गंभीर सीमा में हो सकता है। कृपया तुरंत अपने डॉक्टर से जांच कराएं।"
+
+needs_verification_hi: "सत्यापन आवश्यक: इस मान या संदर्भ सीमा को मूल रिपोर्ट से मिलाकर देखना आवश्यक है।"
+
+range_note_hi: "नोट: मान और छपी संदर्भ सीमा अलग-अलग पैमाने/इकाई में हो सकते हैं — कृपया पैमाना/इकाई जांचें।"
+
+status_labels_hi:
+  normal: "सामान्य"
+  high: "अधिक"
+  low: "कम"
+  critical_high: "गंभीर रूप से अधिक"
+  critical_low: "गंभीर रूप से कम"
+  needs_verification: "सत्यापन आवश्यक"

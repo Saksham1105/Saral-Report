@@ -1,0 +1,54 @@
+{
+  "report_id": "syn_0010",
+  "split": "dev",
+  "test_type": "lft",
+  "layout_id": "layout_b",
+  "lab_name": "Vindhya Bio-Lab",
+  "patient_name": "Pooja Bhosale",
+  "patient_id": "SYN-PT-0010",
+  "is_distorted": true,
+  "ranges_are_synthetic": true,
+  "footer_text": "SYNTHETIC SAMPLE - NOT A REAL REPORT",
+  "tests": [
+    {
+      "printed_name": "Bilirubin Total",
+      "canonical_name": "total_bilirubin",
+      "printed_value": "0.30",
+      "canonical_value": 0.3,
+      "printed_unit": "mg/dL",
+      "canonical_unit": "mg/dL",
+      "printed_reference_range": "0.20 - 1.20",
+      "flag": "normal"
+    },
+    {
+      "printed_name": "Alanine Aminotransferase",
+      "canonical_name": "alt_sgpt",
+      "printed_value": "30",
+      "canonical_value": 30.0,
+      "printed_unit": "U/L",
+      "canonical_unit": "U/L",
+      "printed_reference_range": "7 - 56",
+      "flag": "normal"
+    },
+    {
+      "printed_name": "AST (SGOT)",
+      "canonical_name": "ast_sgot",
+      "printed_value": "34",
+      "canonical_value": 34.0,
+      "printed_unit": "IU/L",
+      "canonical_unit": "U/L",
+      "printed_reference_range": "10 - 40",
+      "flag": "normal"
+    },
+    {
+      "printed_name": "ALP",
+      "canonical_name": "alkaline_phosphatase",
+      "printed_value": "662",
+      "canonical_value": 662.0,
+      "printed_unit": "U/L",
+      "canonical_unit": "U/L",
+      "printed_reference_range": "44 - 147",
+      "flag": "critical"
+    }
+  ]
+}

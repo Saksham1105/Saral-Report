@@ -1,0 +1,494 @@
+# CITED CLINICAL REFERENCE RANGES & CRITICAL VALUES
+# Requires review by a doctor or medical student before Phase 5.
+# All values were directly read and re-verified from opened URLs on 2026-11-29.
+# Tests without a cited critical entry below cannot be flagged critical.
+
+metadata:
+  review_status: "Requires review by a doctor or medical student before Phase 5."
+  distribution: "development only; not for redistribution or publication until terms are resolved"
+  access_date: "2026-11-29"
+  source_terms_status:
+    arup_critical_2026: "unknown"
+    umich_mlabs_2025: "unknown"
+    medlineplus_lab_tests: "permissive"
+    medlineplus_ency: "restricted"
+
+unit_conversions_ref: "configs/unit_conversions.yaml"
+
+critical_values:
+  hemoglobin:
+    - canonical_unit: "g/dL"
+      source_id: "arup_critical_2026"
+      source_name: "ARUP Laboratories Critical Values List (CORP-APPEND-0104A, Rev. 47)"
+      url: "https://www.aruplab.com/files/resources/testing/ARUP_Critical_Values.pdf"
+      location: "Page 1, Hematology"
+      access_date: "2026-11-29"
+      population: { age_min_days: 7, age_max_years: 120, sex: "any" }
+      critical_low: { value: 7.0, inclusive: false }
+      critical_high: null
+      caveats: "ARUP/University of Utah Health System (>=7 days to adult); birth to 6 days is <=12.0 or >=22.0 g/dL."
+    - canonical_unit: "g/dL"
+      source_id: "umich_mlabs_2025"
+      source_name: "Michigan Medicine Laboratories (MLabs) Critical Value Policy (2025-07-31)"
+      url: "https://mlabs.umich.edu/sites/default/files/2025-08/file/25.07.31.critical-values-policy-3.pdf"
+      location: "Page 3, Hematology (Outpatient)"
+      access_date: "2026-11-29"
+      population: { age_min_months: 3, age_max_years: 120, sex: "any" }
+      critical_low: { value: 6.0, inclusive: false }
+      critical_high: { value: 20.0, inclusive: false }
+      caveats: "Outpatient threshold (age > 3 months for high limit); policy states strictly less than Lower Limit / greater than Upper Limit."
+
+  wbc_count:
+    - canonical_unit: "10^3/uL"
+      source_id: "arup_critical_2026"
+      source_name: "ARUP Laboratories Critical Values List (CORP-APPEND-0104A, Rev. 47)"
+      url: "https://www.aruplab.com/files/resources/testing/ARUP_Critical_Values.pdf"
+      location: "Page 1, Hematology"
+      access_date: "2026-11-29"
+      population: { age_min_years: 0, age_max_years: 120, sex: "any" }
+      critical_low: { value: 2.0, inclusive: true }
+      critical_high: { value: 40.0, inclusive: true }
+      caveats: "ARUP/University of Utah Health System policy."
+    - canonical_unit: "10^3/uL"
+      source_id: "umich_mlabs_2025"
+      source_name: "Michigan Medicine Laboratories (MLabs) Critical Value Policy (2025-07-31)"
+      url: "https://mlabs.umich.edu/sites/default/files/2025-08/file/25.07.31.critical-values-policy-3.pdf"
+      location: "Page 4, Hematology (Outpatient)"
+      access_date: "2026-11-29"
+      population: { age_min_years: 0, age_max_years: 120, sex: "any" }
+      critical_low: null
+      critical_high: { value: 100.0, inclusive: false }
+      caveats: "MLabs outpatient high-only threshold (>100 K/uL)."
+
+  platelet_count:
+    - canonical_unit: "10^3/uL"
+      source_id: "arup_critical_2026"
+      source_name: "ARUP Laboratories Critical Values List (CORP-APPEND-0104A, Rev. 47)"
+      url: "https://www.aruplab.com/files/resources/testing/ARUP_Critical_Values.pdf"
+      location: "Page 1, Hematology"
+      access_date: "2026-11-29"
+      population: { age_min_years: 0, age_max_years: 120, sex: "any" }
+      critical_low: { value: 20.0, inclusive: true }
+      critical_high: { value: 1000.0, inclusive: true }
+      caveats: "ARUP/University of Utah Health System policy (inclusive <=20 or >=1000)."
+    - canonical_unit: "10^3/uL"
+      source_id: "umich_mlabs_2025"
+      source_name: "Michigan Medicine Laboratories (MLabs) Critical Value Policy (2025-07-31)"
+      url: "https://mlabs.umich.edu/sites/default/files/2025-08/file/25.07.31.critical-values-policy-3.pdf"
+      location: "Page 4, Hematology (Outpatient)"
+      access_date: "2026-11-29"
+      population: { age_min_years: 0, age_max_years: 120, sex: "any" }
+      critical_low: { value: 20.0, inclusive: false }
+      critical_high: { value: 1000.0, inclusive: false }
+      caveats: "MLabs outpatient threshold (strictly <20 or >1000 K/uL; inpatient low is 10)."
+
+  total_bilirubin:
+    - canonical_unit: "mg/dL"
+      source_id: "arup_critical_2026"
+      source_name: "ARUP Laboratories Critical Values List (CORP-APPEND-0104A, Rev. 47)"
+      url: "https://www.aruplab.com/files/resources/testing/ARUP_Critical_Values.pdf"
+      location: "Page 1, Chemistry"
+      access_date: "2026-11-29"
+      population: { age_min_years: 0, age_max_years: 120, sex: "any" }
+      critical_low: null
+      critical_high: { value: 15.0, inclusive: false }
+      caveats: "No age qualifier printed on ARUP row (contrast UMich which specifies newborn)."
+    - canonical_unit: "mg/dL"
+      source_id: "umich_mlabs_2025"
+      source_name: "Michigan Medicine Laboratories (MLabs) Critical Value Policy (2025-07-31)"
+      url: "https://mlabs.umich.edu/sites/default/files/2025-08/file/25.07.31.critical-values-policy-3.pdf"
+      location: "Page 1, Chemistry (Newborn)"
+      access_date: "2026-11-29"
+      population: { age_min_days: 0, age_max_days: 28, sex: "any" }
+      critical_low: null
+      critical_high: { value: 15.0, inclusive: false }
+      caveats: "Explicitly qualified as newborn only in MLabs policy."
+
+  serum_potassium:
+    - canonical_unit: "mEq/L"
+      source_id: "arup_critical_2026"
+      source_name: "ARUP Laboratories Critical Values List (CORP-APPEND-0104A, Rev. 47)"
+      url: "https://www.aruplab.com/files/resources/testing/ARUP_Critical_Values.pdf"
+      location: "Page 1, Chemistry"
+      access_date: "2026-11-29"
+      population: { age_min_years: 0, age_max_years: 120, sex: "any" }
+      critical_low: { value: 3.0, inclusive: false }
+      critical_high: { value: 6.1, inclusive: false }
+      caveats: "ARUP reports mmol/L (1:1 with mEq/L for K+)."
+    - canonical_unit: "mEq/L"
+      source_id: "umich_mlabs_2025"
+      source_name: "Michigan Medicine Laboratories (MLabs) Critical Value Policy (2025-07-31)"
+      url: "https://mlabs.umich.edu/sites/default/files/2025-08/file/25.07.31.critical-values-policy-3.pdf"
+      location: "Page 1, Chemistry"
+      access_date: "2026-11-29"
+      population: { age_min_months: 4, age_max_years: 120, sex: "any" }
+      critical_low: { value: 2.5, inclusive: false }
+      critical_high: { value: 6.0, inclusive: false }
+      caveats: "MLabs reports mmol/L (0-3 mos high is 6.5)."
+
+  serum_sodium:
+    - canonical_unit: "mEq/L"
+      source_id: "arup_critical_2026"
+      source_name: "ARUP Laboratories Critical Values List (CORP-APPEND-0104A, Rev. 47)"
+      url: "https://www.aruplab.com/files/resources/testing/ARUP_Critical_Values.pdf"
+      location: "Page 1, Chemistry"
+      access_date: "2026-11-29"
+      population: { age_min_years: 0, age_max_years: 120, sex: "any" }
+      critical_low: { value: 120.0, inclusive: false }
+      critical_high: { value: 160.0, inclusive: false }
+      caveats: "Agrees with MLabs (2025-07-31, Page 1): <120 or >160 mmol/L."
+
+  fasting_glucose:
+    - canonical_unit: "mg/dL"
+      source_id: "arup_critical_2026"
+      source_name: "ARUP Laboratories Critical Values List (CORP-APPEND-0104A, Rev. 47)"
+      url: "https://www.aruplab.com/files/resources/testing/ARUP_Critical_Values.pdf"
+      location: "Page 1, Chemistry"
+      access_date: "2026-11-29"
+      population: { age_min_days: 31, age_max_years: 120, sex: "any" }
+      critical_low: { value: 55.0, inclusive: false }
+      critical_high: { value: 450.0, inclusive: false }
+      caveats: "Applies to >30 days to adult (birth to 30 days is <46 or >200 mg/dL)."
+    - canonical_unit: "mg/dL"
+      source_id: "umich_mlabs_2025"
+      source_name: "Michigan Medicine Laboratories (MLabs) Critical Value Policy (2025-07-31)"
+      url: "https://mlabs.umich.edu/sites/default/files/2025-08/file/25.07.31.critical-values-policy-3.pdf"
+      location: "Page 1, Chemistry"
+      access_date: "2026-11-29"
+      population: { age_min_years: 1, age_max_years: 120, sex: "any" }
+      critical_low: { value: 50.0, inclusive: false }
+      critical_high: { value: 450.0, inclusive: false }
+      caveats: "MLabs generic Glucose threshold (<50 or >450 mg/dL)."
+
+  postprandial_glucose:
+    - canonical_unit: "mg/dL"
+      source_id: "arup_critical_2026"
+      source_name: "ARUP Laboratories Critical Values List (CORP-APPEND-0104A, Rev. 47)"
+      url: "https://www.aruplab.com/files/resources/testing/ARUP_Critical_Values.pdf"
+      location: "Page 1, Chemistry"
+      access_date: "2026-11-29"
+      population: { age_min_days: 31, age_max_years: 120, sex: "any" }
+      critical_low: { value: 55.0, inclusive: false }
+      critical_high: { value: 450.0, inclusive: false }
+      note: "inferred from generic glucose entry"
+      caveats: "ARUP lists Glucose (>30 days to adult) without fasting/PP distinction."
+    - canonical_unit: "mg/dL"
+      source_id: "umich_mlabs_2025"
+      source_name: "Michigan Medicine Laboratories (MLabs) Critical Value Policy (2025-07-31)"
+      url: "https://mlabs.umich.edu/sites/default/files/2025-08/file/25.07.31.critical-values-policy-3.pdf"
+      location: "Page 1, Chemistry"
+      access_date: "2026-11-29"
+      population: { age_min_years: 1, age_max_years: 120, sex: "any" }
+      critical_low: { value: 50.0, inclusive: false }
+      critical_high: { value: 450.0, inclusive: false }
+      note: "inferred from generic glucose entry"
+      caveats: "MLabs lists generic Glucose without fasting/PP distinction."
+
+fallback_ranges:
+  hemoglobin:
+    - kind: "reference_interval"
+      population: { age_min_years: 18, age_max_years: 120, sex: "male" }
+      canonical_unit: "g/dL"
+      normal_low: 13.8
+      normal_high: 17.2
+      source_id: "medlineplus_003645"
+      source_name: "MedlinePlus Medical Encyclopedia (Hemoglobin)"
+      url: "https://medlineplus.gov/ency/article/003645.htm"
+      location: "Normal Results"
+      access_date: "2026-11-29"
+      caveats: "Ranges vary slightly among labs and with altitude."
+    - kind: "reference_interval"
+      population: { age_min_years: 18, age_max_years: 120, sex: "female" }
+      canonical_unit: "g/dL"
+      normal_low: 12.1
+      normal_high: 15.1
+      source_id: "medlineplus_003645"
+      source_name: "MedlinePlus Medical Encyclopedia (Hemoglobin)"
+      url: "https://medlineplus.gov/ency/article/003645.htm"
+      location: "Normal Results"
+      access_date: "2026-11-29"
+      caveats: "Non-pregnant adult female general range; pregnancy lowers thresholds."
+
+  wbc_count:
+    - kind: "reference_interval"
+      population: { age_min_years: 18, age_max_years: 120, sex: "any" }
+      canonical_unit: "10^3/uL"
+      normal_low: 4.5
+      normal_high: 11.0
+      source_id: "medlineplus_003642"
+      source_name: "MedlinePlus Medical Encyclopedia (CBC)"
+      url: "https://medlineplus.gov/ency/article/003642.htm"
+      location: "Normal Results"
+      access_date: "2026-11-29"
+      caveats: "Reported on page as 4,500 to 11,000 cells/mcL."
+
+  rbc_count:
+    - kind: "reference_interval"
+      population: { age_min_years: 18, age_max_years: 120, sex: "male" }
+      canonical_unit: "10^6/uL"
+      normal_low: 4.6
+      normal_high: 6.2
+      source_id: "medlineplus_003642"
+      source_name: "MedlinePlus Medical Encyclopedia (CBC)"
+      url: "https://medlineplus.gov/ency/article/003642.htm"
+      location: "Normal Results"
+      access_date: "2026-11-29"
+      caveats: "Blood counts may vary with altitude."
+    - kind: "reference_interval"
+      population: { age_min_years: 18, age_max_years: 120, sex: "female" }
+      canonical_unit: "10^6/uL"
+      normal_low: 4.2
+      normal_high: 5.4
+      source_id: "medlineplus_003642"
+      source_name: "MedlinePlus Medical Encyclopedia (CBC)"
+      url: "https://medlineplus.gov/ency/article/003642.htm"
+      location: "Normal Results"
+      access_date: "2026-11-29"
+      caveats: "Blood counts may vary with altitude."
+
+  platelet_count:
+    - kind: "reference_interval"
+      population: { age_min_years: 18, age_max_years: 120, sex: "any" }
+      canonical_unit: "10^3/uL"
+      normal_low: 150.0
+      normal_high: 400.0
+      source_id: "medlineplus_003647"
+      source_name: "MedlinePlus Medical Encyclopedia (Platelet count)"
+      url: "https://medlineplus.gov/ency/article/003647.htm"
+      location: "Normal Results"
+      access_date: "2026-11-29"
+      caveats: "Reported as 150,000 to 400,000 platelets/mcL."
+
+  total_cholesterol:
+    - kind: "guideline_target"
+      population: { age_min_years: 20, age_max_years: 120, sex: "any" }
+      canonical_unit: "mg/dL"
+      normal_low: null
+      normal_high: 200.0
+      high_exclusive: true
+      source_id: "medlineplus_cholesterol"
+      source_name: "MedlinePlus Lab Tests (Cholesterol Levels)"
+      url: "https://medlineplus.gov/lab-tests/cholesterol-levels/"
+      location: "What do the results mean? (Men/Women age 20 or older)"
+      access_date: "2026-11-29"
+      caveats: "Guideline target: Healthy level stated as Less than 200 mg/dL (<200)."
+
+  ldl_cholesterol:
+    - kind: "guideline_target"
+      population: { age_min_years: 20, age_max_years: 120, sex: "any" }
+      canonical_unit: "mg/dL"
+      normal_low: null
+      normal_high: 100.0
+      high_exclusive: true
+      source_id: "medlineplus_cholesterol"
+      source_name: "MedlinePlus Lab Tests (Cholesterol Levels)"
+      url: "https://medlineplus.gov/lab-tests/cholesterol-levels/"
+      location: "What do the results mean? (Men/Women age 20 or older)"
+      access_date: "2026-11-29"
+      caveats: "Guideline target: Healthy level stated as Less than 100 mg/dL (<100)."
+
+  hdl_cholesterol:
+    - kind: "guideline_target"
+      population: { age_min_years: 20, age_max_years: 120, sex: "male" }
+      canonical_unit: "mg/dL"
+      normal_low: 40.0
+      normal_high: null
+      source_id: "medlineplus_cholesterol"
+      source_name: "MedlinePlus Lab Tests (Cholesterol Levels)"
+      url: "https://medlineplus.gov/lab-tests/cholesterol-levels/"
+      location: "What do the results mean? (Men age 20 or older)"
+      access_date: "2026-11-29"
+      caveats: "Guideline target: Levels less than 40 mg/dL considered low (>=60 best)."
+    - kind: "guideline_target"
+      population: { age_min_years: 20, age_max_years: 120, sex: "female" }
+      canonical_unit: "mg/dL"
+      normal_low: 50.0
+      normal_high: null
+      source_id: "medlineplus_cholesterol"
+      source_name: "MedlinePlus Lab Tests (Cholesterol Levels)"
+      url: "https://medlineplus.gov/lab-tests/cholesterol-levels/"
+      location: "What do the results mean? (Women age 20 or older)"
+      access_date: "2026-11-29"
+      caveats: "Guideline target: Levels less than 50 mg/dL considered low (>=60 best)."
+
+  triglycerides:
+    - kind: "guideline_target"
+      population: { age_min_years: 18, age_max_years: 120, sex: "any" }
+      canonical_unit: "mg/dL"
+      normal_low: null
+      normal_high: 150.0
+      high_exclusive: true
+      source_id: "medlineplus_003493"
+      source_name: "MedlinePlus Medical Encyclopedia (Triglycerides)"
+      url: "https://medlineplus.gov/ency/article/003493.htm"
+      location: "Normal Results"
+      access_date: "2026-11-29"
+      caveats: "Fasting required; guideline target Normal stated as Less than 150 mg/dL (<150)."
+
+  tsh:
+    - kind: "reference_interval"
+      population: { age_min_years: 18, age_max_years: 120, sex: "any" }
+      canonical_unit: "uIU/mL"
+      normal_low: 0.4
+      normal_high: 4.8
+      source_id: "medlineplus_003684"
+      source_name: "MedlinePlus Medical Encyclopedia (TSH)"
+      url: "https://medlineplus.gov/ency/article/003684.htm"
+      location: "Normal Results"
+      access_date: "2026-11-29"
+      caveats: "Varies during day (morning preferred); some labs use higher upper limit in older adults."
+
+  free_t4:
+    - kind: "reference_interval"
+      population: { age_min_years: 18, age_max_years: 120, sex: "any" }
+      canonical_unit: "ng/dL"
+      normal_low: 0.8
+      normal_high: 1.9
+      source_id: "medlineplus_003517"
+      source_name: "MedlinePlus Medical Encyclopedia (Free T4)"
+      url: "https://medlineplus.gov/ency/article/003517.htm"
+      location: "Normal Results"
+      access_date: "2026-11-29"
+      caveats: "Varies by assay method."
+
+  free_t3:
+    - kind: "reference_interval"
+      population: { age_min_years: 20, age_max_years: 120, sex: "any" }
+      canonical_unit: "pg/mL"
+      normal_low: 2.1
+      normal_high: 4.4
+      source_id: "medlineplus_003687"
+      source_name: "MedlinePlus Medical Encyclopedia (T3 / Free T3)"
+      url: "https://medlineplus.gov/ency/article/003687.htm"
+      location: "Normal Results"
+      access_date: "2026-11-29"
+      caveats: "Reported as 210 to 440 pg/dL (converted by 0.01 to pg/mL); age-specific below age 20."
+
+  total_bilirubin:
+    - kind: "reference_interval"
+      population: { age_min_years: 18, age_max_years: 120, sex: "any" }
+      canonical_unit: "mg/dL"
+      normal_low: 0.1
+      normal_high: 1.2
+      source_id: "medlineplus_003479"
+      source_name: "MedlinePlus Medical Encyclopedia (Bilirubin)"
+      url: "https://medlineplus.gov/ency/article/003479.htm"
+      location: "Normal Results"
+      access_date: "2026-11-29"
+      caveats: "Total bilirubin in adults."
+
+  alt_sgpt:
+    - kind: "reference_interval"
+      population: { age_min_years: 18, age_max_years: 120, sex: "any" }
+      canonical_unit: "U/L"
+      normal_low: 4.0
+      normal_high: 36.0
+      source_id: "medlineplus_003473"
+      source_name: "MedlinePlus Medical Encyclopedia (ALT)"
+      url: "https://medlineplus.gov/ency/article/003473.htm"
+      location: "Normal Results"
+      access_date: "2026-11-29"
+      caveats: "Varies by laboratory assay."
+
+  ast_sgot:
+    - kind: "reference_interval"
+      population: { age_min_years: 18, age_max_years: 120, sex: "any" }
+      canonical_unit: "U/L"
+      normal_low: 8.0
+      normal_high: 33.0
+      source_id: "medlineplus_003472"
+      source_name: "MedlinePlus Medical Encyclopedia (AST)"
+      url: "https://medlineplus.gov/ency/article/003472.htm"
+      location: "Normal Results"
+      access_date: "2026-11-29"
+      caveats: "Varies by laboratory assay."
+
+  alkaline_phosphatase:
+    - kind: "reference_interval"
+      population: { age_min_years: 18, age_max_years: 120, sex: "any" }
+      canonical_unit: "U/L"
+      normal_low: 40.0
+      normal_high: 129.0
+      source_id: "medlineplus_003470"
+      source_name: "MedlinePlus Medical Encyclopedia (ALP)"
+      url: "https://medlineplus.gov/ency/article/003470.htm"
+      location: "Normal Results"
+      access_date: "2026-11-29"
+      caveats: "Higher levels normal in growing children and pregnancy; varies with age/sex."
+
+  serum_creatinine:
+    - kind: "reference_interval"
+      population: { age_min_years: 18, age_max_years: 120, sex: "male" }
+      canonical_unit: "mg/dL"
+      normal_low: 0.7
+      normal_high: 1.3
+      source_id: "medlineplus_003475"
+      source_name: "MedlinePlus Medical Encyclopedia (Creatinine)"
+      url: "https://medlineplus.gov/ency/article/003475.htm"
+      location: "Normal Results"
+      access_date: "2026-11-29"
+      caveats: "Varies by body size and muscle mass."
+    - kind: "reference_interval"
+      population: { age_min_years: 18, age_max_years: 120, sex: "female" }
+      canonical_unit: "mg/dL"
+      normal_low: 0.5
+      normal_high: 0.95
+      source_id: "medlineplus_003475"
+      source_name: "MedlinePlus Medical Encyclopedia (Creatinine)"
+      url: "https://medlineplus.gov/ency/article/003475.htm"
+      location: "Normal Results"
+      access_date: "2026-11-29"
+      caveats: "Varies by body size and muscle mass."
+
+  serum_potassium:
+    - kind: "reference_interval"
+      population: { age_min_years: 18, age_max_years: 120, sex: "any" }
+      canonical_unit: "mEq/L"
+      normal_low: 3.7
+      normal_high: 5.2
+      source_id: "medlineplus_003484"
+      source_name: "MedlinePlus Medical Encyclopedia (Potassium)"
+      url: "https://medlineplus.gov/ency/article/003484.htm"
+      location: "Normal Results"
+      access_date: "2026-11-29"
+      caveats: "Hemolysis can falsely elevate serum potassium."
+
+  serum_sodium:
+    - kind: "reference_interval"
+      population: { age_min_years: 18, age_max_years: 120, sex: "any" }
+      canonical_unit: "mEq/L"
+      normal_low: 135.0
+      normal_high: 145.0
+      source_id: "medlineplus_003481"
+      source_name: "MedlinePlus Medical Encyclopedia (Sodium)"
+      url: "https://medlineplus.gov/ency/article/003481.htm"
+      location: "Normal Results"
+      access_date: "2026-11-29"
+      caveats: "Varies slightly among laboratories."
+
+  fasting_glucose:
+    - kind: "reference_interval"
+      population: { age_min_years: 18, age_max_years: 120, sex: "any" }
+      canonical_unit: "mg/dL"
+      normal_low: 70.0
+      normal_high: 99.0
+      source_id: "medlineplus_003482"
+      source_name: "MedlinePlus Medical Encyclopedia (Blood glucose)"
+      url: "https://medlineplus.gov/ency/article/003482.htm"
+      location: "Normal Results"
+      access_date: "2026-11-29"
+      caveats: "Requires fasting (>=8 hours)."
+
+  hba1c:
+    - kind: "reference_interval"
+      population: { age_min_years: 18, age_max_years: 120, sex: "any" }
+      canonical_unit: "%"
+      normal_low: null
+      normal_high: 5.7
+      high_exclusive: true
+      source_id: "medlineplus_003640"
+      source_name: "MedlinePlus Medical Encyclopedia (A1C)"
+      url: "https://medlineplus.gov/ency/article/003640.htm"
+      location: "Normal Results"
+      access_date: "2026-11-29"
+      caveats: "Diagnostic normal (<5.7%); may be inaccurate in anemia, kidney/liver disease, or hemoglobinopathies."
