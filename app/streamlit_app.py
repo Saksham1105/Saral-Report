@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import io
+import logging
 import os
 import sys
 import tempfile
@@ -29,6 +30,7 @@ SAMPLE_FILES = sorted(path.name for path in SAMPLES_DIR.glob("syn_*.png"))
 ALLOWED_IMAGE_EXTENSIONS = {".png", ".jpg", ".jpeg"}
 ALLOWED_PIL_FORMATS = {"PNG", "JPEG"}
 MAX_UPLOAD_BYTES = 10 * 1024 * 1024
+LOGGER = logging.getLogger(__name__)
 
 UI_TEXT: dict[str, dict[str, str]] = {
     "हिंदी": {
@@ -400,6 +402,7 @@ def main() -> None:
                         st.session_state["last_result"] = _run_image(upload_bytes, upload_name, age_arg, sex_arg)
                         st.session_state["last_filename"] = upload_name
                 except Exception:
+                    LOGGER.exception("Report processing failed in the offline pipeline")
                     st.error(ui["processing_error"])
                     st.session_state.pop("last_result", None)
 

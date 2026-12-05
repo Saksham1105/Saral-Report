@@ -178,3 +178,8 @@
 - The Python 3.12 deployment installed all demo dependencies, but Streamlit ran `app/streamlit_app.py` without the repository root on `sys.path`, so importing `src.pipeline` failed.
 - Added a startup bootstrap that inserts the repository root into `sys.path`, sets it as the working directory for relative config/font paths, and resolves the synthetic sample folder from that root.
 - Started Streamlit from the `app/` directory with no `PYTHONPATH` override; the health endpoint returned `HTTP 200 ok`. The Streamlit Cloud redeployment must still be retried.
+
+### 2026-12-05 - Report processing error diagnostics
+- Confirmed the displayed Hindi/Hinglish processing message is a generic fallback and the app previously swallowed the underlying exception.
+- Added server-side traceback logging for pipeline failures. The uploaded report bytes and OCR text are not logged by this handler; the UI continues to show the generic message.
+- Python 3.10 `py_compile` passed. The actual OCR/pipeline failure remains unknown until the hosted app is retried and its logs are reviewed.
