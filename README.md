@@ -14,9 +14,13 @@ An **explanation aid** (NOT a diagnostic tool) that converts lab report images i
    python -m venv venv
    .\venv\Scripts\Activate.ps1
    ```
-2. Install pinned dependencies:
+2. Install the demo dependencies:
    ```powershell
    venv\Scripts\python.exe -m pip install -r requirements.txt
+   ```
+   The root requirements file includes `requirements-demo.txt`, so Streamlit Community Cloud installs only what the web demo needs. For research, training, or running the full test suite, install the complete development set instead:
+   ```powershell
+   venv\Scripts\python.exe -m pip install -r requirements-research.txt
    ```
 3. *(Optional, for synthetic LLM runs only)* Copy `.env.example` to `.env` and set `GEMINI_API_KEY`. Never send real or uploaded patient images to external APIs.
 
@@ -50,6 +54,14 @@ Verified: `73 passed` (`tests/test_explain.py`, `tests/test_ocr.py`, `tests/test
   docker run --rm -p 127.0.0.1:8501:8501 medical-report-simplifier-demo
   ```
   Then open `http://localhost:8501` in your browser. See [docs/DEMO_GUIDE.md](docs/DEMO_GUIDE.md) for walkthrough steps.
+
+## Deploy on Streamlit Community Cloud
+
+1. Create a new app for `Saksham1105/Saral-Report`, branch `main`, with main file `app/streamlit_app.py`.
+2. In **Advanced settings**, select **Python 3.12** before deploying. `paddlepaddle==3.3.1` does not provide a Python 3.14 wheel; Streamlit fixes the Python version when the app is created.
+3. Deploy. Community Cloud reads the root `requirements.txt`, which includes only `requirements-demo.txt`. The first uncached OCR run may take longer while PaddleOCR downloads its model files.
+
+For research, training, and the full test suite, use `requirements-research.txt` in a local development environment instead of the smaller Community Cloud dependency set.
 
 - **Privacy and demo limits:** Templates mode runs OCR and explanations locally without sending the report to an LLM/API. Uploaded temporary image files are deleted after processing; results remain in the active app session. The first OCR run may download model files. Use only synthetic or properly anonymized reports. Replacing a name with “Patient A” alone does not anonymize a report. Arbitrary layouts may not parse correctly; uncertain readings must be checked against the original.
 - **Synthetic demo uploads:** Ten synthetic PNGs with JSON sidecars are in [`sample data to test/`](sample%20data%20to%20test/README.md). They cover the six supported lab panels and are separate from the frozen 50-report research evaluation set.

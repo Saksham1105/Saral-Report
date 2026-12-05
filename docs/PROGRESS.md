@@ -167,3 +167,9 @@
 - Published the prepared handoff project to https://github.com/Saksham1105/Saral-Report on main. Preserved the repository MIT license and kept the project README as the repository README.
 - Included the requested human review checklist PDF; verified its extracted content is a review checklist, not a patient report. The .env file is absent and .env.example contains empty placeholders.
 - Verified the remote main branch and confirmed 120 tracked project paths.
+
+### 2026-12-05 - Streamlit deployment dependency cleanup
+- Changed the root `requirements.txt` to include only `requirements-demo.txt`, which is the runtime set already used by Docker.
+- Preserved the previous full pinned package list in `requirements-research.txt` for research, training, and the complete test suite; clarified both install paths in README.
+- The failed deployment used Python 3.14, for which `paddlepaddle==3.3.1` has no wheel. The README now says to select Python 3.12 in Streamlit Community Cloud Advanced settings when creating the app.
+- Verified the root demo requirements with a successful `pip install --dry-run --ignore-installed -r requirements.txt` on local Python 3.10. Streamlit Cloud redeployment remains pending and must be checked on the newly created app.
