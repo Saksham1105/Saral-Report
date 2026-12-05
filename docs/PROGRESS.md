@@ -163,7 +163,7 @@
 - Built and ran Docker image locally; HTTP 200 at http://127.0.0.1:8504/. Browser confirmed synthetic sample syn_0001.png produces Hindi result cards, verification notices, disclaimer, PDF control and share text.
 - Desktop and mobile layouts visually checked. Model accuracy and clinical validation remain out of scope for this demo refresh.
 
-### 2026-12-05 — GitHub handoff
-- Published the prepared handoff project to https://github.com/Saksham1105/Saral-Report on main (commit ebd4e34). Preserved the repository's existing MIT LICENSE and kept the project README as the repository README.
-- Included the explicitly requested human review checklist PDF; verified its extracted content is a review checklist and not a patient report. .env remains absent; .env.example contains empty placeholders.
-- Remote verification: git ls-remote reported bd4e34f3404d42a34e2e1f641d1b26e198ad0b0 for efs/heads/main; 120 tracked paths in the published tree.
+### 2026-12-05 - GitHub handoff
+- Published the prepared handoff project to https://github.com/Saksham1105/Saral-Report on main. Preserved the repository MIT license and kept the project README as the repository README.
+- Included the requested human review checklist PDF; verified its extracted content is a review checklist, not a patient report. The .env file is absent and .env.example contains empty placeholders.
+- Verified the remote main branch and confirmed 120 tracked project paths.
