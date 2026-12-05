@@ -173,3 +173,8 @@
 - Preserved the previous full pinned package list in `requirements-research.txt` for research, training, and the complete test suite; clarified both install paths in README.
 - The failed deployment used Python 3.14, for which `paddlepaddle==3.3.1` has no wheel. The README now says to select Python 3.12 in Streamlit Community Cloud Advanced settings when creating the app.
 - Verified the root demo requirements with a successful `pip install --dry-run --ignore-installed -r requirements.txt` on local Python 3.10. Streamlit Cloud redeployment remains pending and must be checked on the newly created app.
+
+### 2026-12-05 - Streamlit Cloud import path fix
+- The Python 3.12 deployment installed all demo dependencies, but Streamlit ran `app/streamlit_app.py` without the repository root on `sys.path`, so importing `src.pipeline` failed.
+- Added a startup bootstrap that inserts the repository root into `sys.path`, sets it as the working directory for relative config/font paths, and resolves the synthetic sample folder from that root.
+- Started Streamlit from the `app/` directory with no `PYTHONPATH` override; the health endpoint returned `HTTP 200 ok`. The Streamlit Cloud redeployment must still be retried.

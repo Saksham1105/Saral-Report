@@ -3,9 +3,20 @@
 from __future__ import annotations
 
 import io
+import os
+import sys
 import tempfile
 from pathlib import Path
 from typing import Any
+
+# Streamlit Cloud may execute this file with only ``app/`` on sys.path. Add
+# the repository root so the sibling ``src`` package and project config files
+# resolve the same way they do in Docker.
+PROJECT_ROOT = Path(__file__).resolve().parents[1]
+PROJECT_ROOT_STR = str(PROJECT_ROOT)
+if PROJECT_ROOT_STR not in sys.path:
+    sys.path.insert(0, PROJECT_ROOT_STR)
+os.chdir(PROJECT_ROOT)
 
 import streamlit as st
 from PIL import Image, UnidentifiedImageError
@@ -13,7 +24,7 @@ from PIL import Image, UnidentifiedImageError
 from src.pipeline import run_pipeline
 from src.report_export import build_pdf, build_share_text
 
-SAMPLES_DIR = Path("sample data to test")
+SAMPLES_DIR = PROJECT_ROOT / "sample data to test"
 SAMPLE_FILES = sorted(path.name for path in SAMPLES_DIR.glob("syn_*.png"))
 ALLOWED_IMAGE_EXTENSIONS = {".png", ".jpg", ".jpeg"}
 ALLOWED_PIL_FORMATS = {"PNG", "JPEG"}
